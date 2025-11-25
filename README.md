@@ -1,20 +1,46 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# 🐉 Drako Learnmaster — Day 4 Active Recall Voice Tutor
 
-# Run and deploy your AI Studio app
+**Drako Learnmaster** is the Day 4 upgrade of **Dragon Sage**, built for the *Murf AI 10 Days Voice Agents Challenge*.  
+It transforms Dragon Sage into a **voice-based active recall learning coach** that explains concepts, quizzes the user, and then asks them to teach the topic back.
 
-This contains everything you need to run your app locally.
+The project uses **JSON-based concepts**, **dynamic voice switching**, and **teach-back evaluation** to improve learning through *active recall*.
 
-View your app in AI Studio: https://ai.studio/apps/drive/1LWTPVHrO773LKf66fSIpZ5RSUmWyq_1M
+---
 
-## Run Locally
+## 🎯 What Makes Drako Learnmaster Unique?
 
-**Prerequisites:**  Node.js
+✔ Same calm Dragon Sage personality and UI theme  
+✔ Fully **voice-interactive learning**  
+✔ Concepts stored and loaded from a **JSON file**  
+✔ **Three learning modes**:
+| Mode | Purpose | Murf Falcon Voice |
+|------|---------|------------------|
+| `learn` | Explains concept using summary | Matthew |
+| `quiz` | Asks questions based on the concept | Alicia |
+| `teach_back` | Learner explains concept back | Ken |
 
+✔ Switch modes anytime by asking  
+✔ No numeric grading — only supportive feedback  
+✔ Cozy **Dragon Café UI styling** carried from previous days  
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+---
+
+## 📚 JSON Course Content (Required)
+
+A small JSON file (like `day4_tutor_content.json`) holds the lessons. Example:
+
+```json
+[
+  {
+    "id": "variables",
+    "title": "Variables",
+    "summary": "Variables store values so you can reuse them later...",
+    "sample_question": "What is a variable and why is it useful?"
+  },
+  {
+    "id": "loops",
+    "title": "Loops",
+    "summary": "Loops let you repeat an action multiple times...",
+    "sample_question": "Explain the difference between a for loop and a while loop."
+  }
+]
