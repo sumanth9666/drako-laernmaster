@@ -1,0 +1,7 @@
+{
+  "name": "Drako Learnmaster",
+  "description": "A wise dragon mentor for active recall learning using Voice AI.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
